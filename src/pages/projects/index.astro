@@ -1,0 +1,27 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ProjectCard from "../../components/ProjectCard.astro";
+import TagFilter from "../../components/TagFilter";
+
+const allProjects = await getCollection("projects");
+
+const projects = allProjects.sort((a, b) => {
+  if (a.data.featured !== b.data.featured) return a.data.featured ? -1 : 1;
+  return b.data.year - a.data.year;
+});
+
+const tags = [...new Set(allProjects.flatMap((project) => project.data.tags))].sort();
+---
+
+<BaseLayout title="Projects" description="Coding projects — web apps, games, and AI experiments.">
+  <h1 class="text-3xl font-medium text-text">Projects</h1>
+
+  <div class="mt-8">
+    <TagFilter client:load tags={tags} />
+
+    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+      {projects.map((project) => <ProjectCard project={project} />)}
+    </div>
+  </div>
+</BaseLayout>

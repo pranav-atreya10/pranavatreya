@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE } from "../lib/site";
+---
+
+<BaseLayout title="About" description="A little about Pranav Atreya.">
+  <h1 class="text-3xl font-medium text-text">About</h1>
+
+  <div class="mt-8 max-w-prose space-y-6 text-text">
+    <p>
+      Hello, I'm Pranav. I'm 14, a freshman at Livingston High School, New Jersey. I am an
+      American citizen, although my family is of Indian and Tamil descent. My mother tongue is
+      Kannada.
+    </p>
+    <p>
+      Most of my free time goes into learning and building things. I am curious about emerging
+      technologies, consumer technologies, and geopolitics. I work in stints, focusing devotedly
+      on one thing for a few days, but leaving it later, which is one thing that I am trying to
+      update.
+    </p>
+    <p>
+      Outside of school, I was the General Manager of my middle school's quiz bowl team, playing a
+      big role in team meetings and practices, and helping organize tournaments. In quiz bowl, I
+      am a History / Geography main, and regular captain of the Heritage B team.
+    </p>
+    <p>
+      Additionally, I started a digital products business in the summer of 2025, under the name
+      CholaHQ. I made 20+ sales in 24 hours, and my Notion templates have over 6,000 views and
+      2,000 downloads.
+    </p>
+    <p>
+      If you want to get in touch, find me at <a href={`mailto:${SITE.email}`} class="text-accent no-underline hover:underline">{SITE.email}</a>, <a href={SITE.instagram} class="text-accent no-underline hover:underline">Instagram</a>, or <a href={SITE.github} class="text-accent no-underline hover:underline">GitHub</a>.
+    </p>
+  </div>
+</BaseLayout>

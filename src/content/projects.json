@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "streamline-llm",
+    "title": "Streamline LLM",
+    "blurb": "A website where you can input your own OpenAI API key and get your own chatbot.",
+    "description": "Streamline LLM lets anyone drop in their own OpenAI API key and immediately get a working chatbot, without signing up for anything or touching a line of code. No key is ever stored server-side — it's used to call the API directly from your own session.",
+    "tags": ["web", "ai"],
+    "stack": ["Next.js", "TypeScript", "OpenAI API"],
+    "year": 2026,
+    "github": "https://github.com/pranav-atreya10/Streamline-LLM",
+    "demo": "https://streamline-llm.vercel.app",
+    "featured": true,
+    "scope": "few weeks"
+  },
+  {
+    "slug": "kodabox",
+    "title": "KodaBox",
+    "blurb": "A simple note app for quick notes.",
+    "description": "KodaBox is a simple note app for quick notes — open it, type, and it's saved. No folders, no formatting menus, no accounts to set up first.",
+    "tags": ["web"],
+    "stack": ["Next.js", "TypeScript"],
+    "year": 2025,
+    "github": "https://github.com/pranav-atreya10/kodabox",
+    "demo": "https://kodabox-notes.vercel.app",
+    "featured": true,
+    "scope": "few weeks"
+  },
+  {
+    "slug": "voicevision",
+    "title": "VoiceVision",
+    "blurb": "An app to help people see with their phone.",
+    "description": "VoiceVision uses a phone's camera to describe the world around you out loud, built to give people with visual impairments a faster way to understand their surroundings. Built with a couple of friends at a hackathon.",
+    "tags": ["ai"],
+    "stack": ["Swift"],
+    "year": 2025,
+    "featured": true,
+    "scope": "weekend"
+  }
+]

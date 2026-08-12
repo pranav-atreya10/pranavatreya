@@ -1,0 +1,40 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import { NAV_LINKS } from "../lib/site";
+
+const allProjects = await getCollection("projects");
+const featured = allProjects
+  .filter((project) => project.data.featured)
+  .sort((a, b) => b.data.year - a.data.year)
+  .slice(0, 3);
+---
+
+<BaseLayout title="Pranav Atreya">
+  <h1
+    class="text-[clamp(3rem,11vw,7rem)] leading-[0.95] font-medium tracking-tight text-balance"
+  >
+    Pranav Atreya
+  </h1>
+  <p class="mt-8 max-w-prose text-muted">
+    I'm 14 and I build web apps, games, and small AI experiments, and I compete in hackathons and
+    academic tournaments on the side.
+  </p>
+
+  <div class="mt-16">
+    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+      {featured.map((project) => <ProjectCard project={project} size="large" />)}
+    </div>
+  </div>
+
+  <nav aria-label="Explore" class="mt-16 flex flex-wrap gap-x-8 gap-y-2 border-t border-border pt-8">
+    {
+      NAV_LINKS.map((link) => (
+        <a href={link.href} class="text-text no-underline hover:text-accent">
+          {link.label} &rarr;
+        </a>
+      ))
+    }
+  </nav>
+</BaseLayout>

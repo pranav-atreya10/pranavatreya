@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "gaicom-ai-hackathon-2025",
+    "name": "GAICOM AI Hackathon",
+    "date": "2025-11-09",
+    "type": "hackathon",
+    "what": "Built VoiceVision — an app to help people see with their phone — with a couple of friends."
+  },
+  {
+    "slug": "livingston-ace-iii-2025",
+    "name": "Livingston ACE III",
+    "fullName": "Livingston Academic Competitive Extravaganza III",
+    "date": "2025-11-08",
+    "location": "Livingston, NJ",
+    "type": "quiz bowl",
+    "what": "Played for Heritage A in a NAQT quiz bowl tournament.",
+    "result": "9th place",
+    "division": "Heritage A",
+    "ppg": 5.91,
+    "individualRank": "87th",
+    "link": "https://www.naqt.com/stats/tournament/standings.jsp?tournament_id=17512",
+    "playerLink": "https://www.naqt.com/stats/tournament/player.jsp?team_member_id=1193985",
+    "teamLink": "https://www.naqt.com/stats/tournament/team.jsp?team_id=668324"
+  },
+  {
+    "slug": "charter-oak-scholastic-open-xiv-2025",
+    "name": "Charter Oak",
+    "fullName": "Charter Oak Scholastic Open XIV",
+    "date": "2025-11-15",
+    "location": "Darien, CT",
+    "type": "quiz bowl",
+    "what": "Captained Heritage B in a NAQT quiz bowl tournament.",
+    "result": "9th place",
+    "division": "Heritage B (Captain)",
+    "ppg": 51.88,
+    "individualRank": "16th",
+    "link": "https://www.naqt.com/stats/tournament/standings.jsp?tournament_id=17187",
+    "playerLink": "https://www.naqt.com/stats/tournament/player.jsp?team_member_id=1203098",
+    "teamLink": "https://www.naqt.com/stats/tournament/team.jsp?team_id=670468"
+  },
+  {
+    "slug": "bergen-winter-classic-2026",
+    "name": "Bergen Winter Classic",
+    "fullName": "10th Annual Bergen Winter Classic",
+    "date": "2026-01-31",
+    "location": "Teaneck, NJ",
+    "type": "quiz bowl",
+    "what": "Played for Heritage A in a NAQT quiz bowl tournament.",
+    "result": "2nd place",
+    "division": "Heritage A",
+    "ppg": 19.44,
+    "individualRank": "63rd",
+    "link": "https://www.naqt.com/stats/tournament/standings.jsp?tournament_id=17208",
+    "playerLink": "https://www.naqt.com/stats/tournament/player.jsp?team_member_id=1238877",
+    "teamLink": "https://www.naqt.com/stats/tournament/team.jsp?team_id=678457"
+  },
+  {
+    "slug": "hmsat-2026",
+    "name": "HMSAT",
+    "fullName": "Heritage Middle School Academic Tournament",
+    "date": "2026-02-07",
+    "location": "Livingston, NJ",
+    "type": "quiz bowl",
+    "what": "Played for Heritage A in a NAQT quiz bowl tournament.",
+    "result": "8th place",
+    "division": "Heritage A",
+    "ppg": 42.5,
+    "individualRank": "15th",
+    "link": "https://www.naqt.com/stats/tournament/standings.jsp?tournament_id=17733",
+    "playerLink": "https://www.naqt.com/stats/tournament/player.jsp?team_member_id=1243940",
+    "teamLink": "https://www.naqt.com/stats/tournament/team.jsp?team_id=690271"
+  },
+  {
+    "slug": "livingston-march-madness-invitational-2026",
+    "name": "March Madness",
+    "fullName": "Livingston March Madness Invitational",
+    "date": "2026-03-07",
+    "location": "Livingston, NJ",
+    "type": "quiz bowl",
+    "what": "Captained Heritage A in a NAQT quiz bowl tournament.",
+    "result": "12th place",
+    "division": "Heritage A (Captain)",
+    "ppg": 35,
+    "individualRank": "26th",
+    "link": "https://www.naqt.com/stats/tournament/standings.jsp?tournament_id=17207",
+    "playerLink": "https://www.naqt.com/stats/tournament/player.jsp?team_member_id=1270049",
+    "teamLink": "https://www.naqt.com/stats/tournament/team.jsp?team_id=695090"
+  },
+  {
+    "slug": "2026-msnct",
+    "name": "2026 MSNCT",
+    "fullName": "2026 Middle School National Championship Tournament",
+    "date": "2026-05-08",
+    "dateLabel": "May 8–10, 2026",
+    "location": "Rosemont, IL",
+    "type": "quiz bowl",
+    "what": "Captained Heritage B at nationals in a NAQT quiz bowl tournament.",
+    "result": "21st place",
+    "division": "Heritage B (Captain)",
+    "ppg": 37.84,
+    "individualRank": "122nd",
+    "link": "https://www.naqt.com/stats/tournament/standings.jsp?tournament_id=17100",
+    "playerLink": "https://www.naqt.com/stats/tournament/player.jsp?team_member_id=1263948",
+    "teamLink": "https://www.naqt.com/stats/tournament/team.jsp?team_id=693190"
+  },
+  {
+    "slug": "iac-regionals-1-north-jersey-2026",
+    "name": "IAC Regionals 1 - North Jersey",
+    "fullName": "2026 Northern New Jersey Winter Regional Tournament",
+    "date": "2026-01-24",
+    "location": "Northern New Jersey",
+    "type": "academic bee",
+    "what": "Competed in the Science, History, and Geography bees.",
+    "events": [
+      {
+        "name": "Science bee",
+        "result": "4th place",
+        "points": 29,
+        "link": "https://docs.google.com/spreadsheets/d/1-nkRThun7ACZnLFnHrHq3BR7PcG8rz1dkEa9quOaAAc/edit?gid=153676822#gid=153676822"
+      },
+      {
+        "name": "History bee",
+        "result": "6th place",
+        "points": 24,
+        "link": "https://docs.google.com/spreadsheets/d/1-nkRThun7ACZnLFnHrHq3BR7PcG8rz1dkEa9quOaAAc/edit?gid=406505172#gid=406505172"
+      },
+      {
+        "name": "Geography bee",
+        "result": "2nd place",
+        "points": 33,
+        "link": "https://docs.google.com/spreadsheets/d/1-nkRThun7ACZnLFnHrHq3BR7PcG8rz1dkEa9quOaAAc/edit?gid=442599698#gid=442599698"
+      }
+    ]
+  },
+  {
+    "slug": "iac-regionals-2-princeton-university-2026",
+    "name": "IAC Regionals 2 - Princeton University",
+    "fullName": "2026 Princeton University Regional Tournament",
+    "date": "2026-03-21",
+    "location": "Princeton, NJ",
+    "type": "academic bee",
+    "what": "Competed in the History and Geography bees.",
+    "events": [
+      {
+        "name": "History bee",
+        "result": "2nd place",
+        "points": 32,
+        "link": "https://docs.google.com/spreadsheets/d/1vwogT2O4gdYcv8_tOo6UM5W6JdKGEqPy-NVqPLN5B-A/edit?gid=2125972180#gid=2125972180"
+      },
+      {
+        "name": "Geography bee",
+        "result": "1st place",
+        "points": 40,
+        "link": "https://docs.google.com/spreadsheets/d/1vwogT2O4gdYcv8_tOo6UM5W6JdKGEqPy-NVqPLN5B-A/edit?gid=1190083017#gid=1190083017"
+      }
+    ]
+  },
+  {
+    "slug": "national-geography-bowl-2026",
+    "name": "National Geography Bowl",
+    "fullName": "2026 National Geography Bowl National Championships",
+    "date": "2026-05-16",
+    "type": "academic bowl",
+    "what": "Teamed up with Aarav Shriram.",
+    "result": "6th place",
+    "division": "Heritage Middle School",
+    "link": "https://docs.google.com/spreadsheets/d/1326lyR3L3asxrXBvUWMEOfuCNdzsSBbOngII2M7Y0S4/edit?gid=1006892875#gid=1006892875"
+  },
+  {
+    "slug": "iac-nationals-2026",
+    "name": "IAC Nationals",
+    "fullName": "2026 Middle & Elementary School National Championships",
+    "date": "2026-05-21",
+    "dateLabel": "May 21–25, 2026",
+    "type": "academic bee",
+    "what": "Competed in the US Geography Bee, US Geography Championships, and National Geography Bee.",
+    "events": [
+      {
+        "name": "US Geography Bee",
+        "result": "9th place",
+        "link": "https://docs.google.com/spreadsheets/d/1yiWJ7j8nTwYQNzP5p2ojVV8kU2l3vy291tZm9qbWEp4/edit?gid=0#gid=0"
+      },
+      {
+        "name": "US Geography Championships",
+        "result": "10th place",
+        "link": "https://docs.google.com/spreadsheets/d/1i1Pgoz0Qwdswn2STQOApju9KTbzj0DxXwN1rGlpBqlY/edit?gid=484010687#gid=484010687"
+      },
+      {
+        "name": "National Geography Bee",
+        "result": "25th place",
+        "link": "https://docs.google.com/spreadsheets/d/13O6RedxX9d3WYWHaxwrfduGnJD81Cpjd7q1iR5qv1OQ/edit?gid=0#gid=0"
+      }
+    ]
+  },
+  {
+    "slug": "national-academic-bowl-2026",
+    "name": "National Academic Bowl",
+    "fullName": "2026 National Academic Bowl",
+    "date": "2026-05-22",
+    "dateLabel": "May 22–24, 2026",
+    "type": "academic bowl",
+    "what": "Teamed up with Darsh Thakur, Aaryash Sujit, Aarav Shriram, and Vasant Raghavan.",
+    "result": "1st place",
+    "division": "Heritage Middle School",
+    "link": "https://docs.google.com/spreadsheets/d/1fk6NRa_1jb0lEfaSCnAgM50slIkBlJW4hu5XFoQ8IhA/edit?gid=99887190#gid=99887190"
+  },
+  {
+    "slug": "njcgtp-model-un-2026",
+    "name": "Jr. Model UN",
+    "fullName": "NJCGTP Model UN 2026",
+    "date": "2026-03-18",
+    "location": "William Paterson University",
+    "type": "model UN",
+    "what": "Represented UNEP with teammate Prisha Chandak.",
+    "result": "Honorable Mention for Delegation"
+  },
+  {
+    "slug": "academically-speaking-2026",
+    "name": "Academically Speaking",
+    "fullName": "Essex County Gifted and Talented Academically Speaking",
+    "date": "2026-05-28",
+    "type": "academic bowl",
+    "what": "Teamed up with Darsh Thakur, Aaryash Sujit, Advait Joshi, Patrick Gao, and Jessica Liu.",
+    "result": "1st place",
+    "division": "Varsity"
+  }
+]
