@@ -2,6 +2,8 @@
 
 Personal portfolio for Pranav Atreya — projects and competitions.
 
+hi
+
 ## Stack
 
 - [Astro](https://astro.build) (static output) + TypeScript
