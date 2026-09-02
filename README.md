@@ -1,4 +1,4 @@
-# pranavatreya.com
+# atreyapranav.com
 
 Personal portfolio for Pranav Atreya — projects and competitions.
 
